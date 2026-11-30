@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LibroVivo · Brand Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#1F7A5C; --azul:#14344F; --crema:#F7F3E8;
+    --mostaza:#E6A23C; --pizarra:#5B6B73; --ladrillo:#B4472E;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--crema);color:var(--azul);font-family:'Inter',sans-serif;line-height:1.55}
+  header{background:var(--verde);color:#fff;padding:48px 32px}
+  header h1{font-family:'Poppins',sans-serif;font-size:clamp(2.2rem,5vw,4rem);margin:0;line-height:1.05}
+  header p{margin:10px 0 0;font-size:1.1rem;opacity:.95}
+  main{max-width:1120px;margin:0 auto;padding:32px 24px 64px}
+  section{background:#fff;border:1px solid #e5ded0;border-radius:14px;padding:26px;margin:22px 0;box-shadow:0 6px 20px rgba(20,52,79,.05)}
+  h2{font-family:'Poppins',sans-serif;color:var(--verde);margin:0 0 18px;font-size:1.5rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+  .swatch{border-radius:12px;overflow:hidden;border:1px solid #e5ded0}
+  .swatch .color{height:96px}
+  .swatch .info{padding:10px 12px;font-size:.85rem}
+  .swatch .info b{display:block;font-family:'Poppins',sans-serif}
+  .font-card{border:1px solid #e5ded0;border-radius:12px;padding:18px}
+  .font-card h3{margin:0 0 4px;font-family:'Poppins',sans-serif}
+  .font-card small{color:var(--pizarra)}
+  .poppins{font-family:'Poppins',sans-serif;font-size:2rem;color:var(--verde)}
+  .inter{font-family:'Inter',sans-serif;font-size:2rem;color:var(--azul)}
+  .logo-demo{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--crema);border-radius:12px;padding:20px}
+  .btn{display:inline-block;background:var(--verde);color:#fff;padding:11px 20px;border-radius:30px;font-family:'Poppins',sans-serif;font-weight:600;text-decoration:none}
+  .btn.sec{background:var(--mostaza);color:var(--azul)}
+  .states span{display:inline-block;padding:6px 14px;border-radius:20px;margin:4px;font-size:.85rem;font-weight:600}
+  .ok{background:rgba(31,122,92,.14);color:var(--verde)}
+  .warn{background:rgba(230,162,60,.2);color:#8a5b12}
+  .bad{background:rgba(180,71,46,.13);color:var(--ladrillo)}
+  .mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+  .phone{background:var(--azul);color:#fff;border-radius:20px;padding:16px;min-height:190px}
+  .phone .bar{height:8px;background:rgba(255,255,255,.25);border-radius:6px;margin-bottom:14px}
+  .phone .card{background:#fff;color:var(--azul);border-radius:10px;padding:10px;margin-bottom:8px;font-size:.8rem}
+  .poster{background:var(--crema);border:2px solid var(--verde);border-radius:12px;padding:16px;text-align:center}
+  .poster h3{font-family:'Poppins',sans-serif;color:var(--verde);margin:6px 0}
+  footer{text-align:center;padding:24px;color:var(--pizarra);font-size:.85rem}
+  code{background:#f0eadc;padding:2px 6px;border-radius:5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>LibroVivo</h1>
+  <p>Tu biblioteca, siempre abierta · Identidad visual de la precooperativa escolar</p>
+</header>
+
+<main>
+  <section>
+    <h2>1. Símbolo y concepto</h2>
+    <div class="logo-demo">
+      <svg width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Logo LibroVivo: libro abierto con flechas de circulación">
+        <rect width="96" height="96" rx="22" fill="#1F7A5C"/>
+        <path d="M48 26c-7-5-15-6-23-4v38c8-2 16-1 23 4 7-5 15-6 23-4V22c-8-2-16-1-23 4z" fill="#F7F3E8"/>
+        <path d="M48 26v38" stroke="#1F7A5C" stroke-width="3"/>
+        <path d="M32 48h11m0 0-4-4m4 4-4 4" stroke="#E6A23C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M64 36H53m0 0 4-4m-4 4 4 4" stroke="#14344F" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <div style="font-family:'Poppins';font-size:2.4rem;color:#1F7A5C;line-height:1">LibroVivo</div>
+        <div style="color:#5B6B73;margin-top:6px">Libro abierto = circulación préstamo → devolución</div>
+      </div>
+    </div>
+    <p style="margin-bottom:0">El libro abierto se convierte en dos flechas que vuelven una a la otra: representa que un ejemplar prestado siempre regresa y sigue vivo en la comunidad.</p>
+  </section>
+
+  <section>
+    <h2>2. Paleta de colores</h2>
+    <div class="grid">
+      <div class="swatch"><div class="color" style="background:#1F7A5C"></div><div class="info"><b>Verde esmeralda</b><code>#1F7A5C</code><br>Primario · logo y botones</div></div>
+      <div class="swatch"><div class="color" style="background:#14344F"></div><div class="info"><b>Azul tinta</b><code>#14344F</code><br>Textos y títulos</div></div>
+      <div class="swatch"><div class="color" style="background:#F7F3E8;border-bottom:1px solid #e5ded0"></div><div class="info"><b>Crema cálido</b><code>#F7F3E8</code><br>Fondos</div></div>
+      <div class="swatch"><div class="color" style="background:#E6A23C"></div><div class="info"><b>Mostaza</b><code>#E6A23C</code><br>Acentos y CTA secundario</div></div>
+      <div class="swatch"><div class="color" style="background:#5B6B73"></div><div class="info"><b>Gris pizarra</b><code>#5B6B73</code><br>Textos secundarios</div></div>
+      <div class="swatch"><div class="color" style="background:#B4472E"></div><div class="info"><b>Rojo ladrillo</b><code>#B4472E</code><br>Estado «vencido»</div></div>
+    </div>
+    <p><b>Accesibilidad:</b> verde y azul sobre crema superan el contraste AA. El color nunca es el único portador del significado: cada estado lleva su etiqueta.</p>
+    <div class="states">
+      <span class="ok">● Disponible</span><span class="warn">● Por vencer</span><span class="bad">● Vencido</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Tipografías</h2>
+    <div class="grid">
+      <div class="font-card"><h3>Poppins</h3><small>Títulos, botones, KPI · 500 / 600 / 700</small><div class="poppins">Aa Biblioteca 123</div><small><a href="https://fonts.google.com/specimen/Poppins">Google Fonts · Poppins</a></small></div>
+      <div class="font-card"><h3>Inter</h3><small>Cuerpo, tablas, formularios · 400 / 500 / 600</small><div class="inter">Aa Biblioteca 123</div><small><a href="https://fonts.google.com/specimen/Inter">Google Fonts · Inter</a></small></div>
+    </div>
+    <p style="margin-bottom:0">Mínimo 16 px en cuerpo y 14 px en etiquetas. Interlineado 1,5. Ambas bajo licencia SIL Open Font License.</p>
+  </section>
+
+  <section>
+    <h2>4. Aplicaciones</h2>
+    <div class="mini">
+      <div class="phone">
+        <div class="bar"></div><div class="bar" style="width:70%"></div>
+        <div style="font-family:'Poppins';font-weight:600;margin:12px 0 10px">Catálogo</div>
+        <div class="card">Rayuela · Cortázar <span style="color:#1F7A5C;font-weight:700">● Disponible</span></div>
+        <div class="card">Ficciones · Borges <span style="color:#B4472E;font-weight:700">● Vencido</span></div>
+        <div class="card">Mis préstamos →</div>
+      </div>
+      <div class="poster">
+        <div style="font-family:'Poppins';color:#14344F">📚 Campaña</div>
+        <h3>Doná un libro</h3>
+        <p style="font-size:.85rem;margin:6px 0 14px">Sumalo al catálogo de nuestra escuela</p>
+        <div class="btn">Sumate 💚</div>
+        <div style="margin-top:14px;font-size:.75rem;color:#5B6B73">QR → catálogo y formulario de socios</div>
+      </div>
+      <div style="border:1px solid #e5ded0;border-radius:12px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:10px">
+        <div style="font-family:'Poppins';color:#1F7A5C">Botones</div>
+        <div><span class="btn">Buscar libro</span></div>
+        <div><span class="btn sec">Donar libro</span></div>
+        <div style="font-size:.8rem;color:#5B6B73">Radio 30 px · Poppins semibold · 14–16 px</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Voz de marca</h2>
+    <ul style="margin:0;padding-left:20px">
+      <li>Cercana y participativa: «sumate», «nosotros/as», «tu biblioteca».</li>
+      <li>Clara: sin tecnicismos cuando se habla a estudiantes y familias.</li>
+      <li>Optimista, sin promesas irreales: se muestran datos reales del piloto.</li>
+      <li>Solidaria: cada mensaje recuerda que el excedente se reinvierte en libros.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>LibroVivo · Precooperativa Biblioteca Escolar · Brand board — noviembre 2026</footer>
+</body>
+</html>
