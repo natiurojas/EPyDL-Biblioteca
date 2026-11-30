@@ -258,16 +258,19 @@ El nombre combina «libro» con «vivo» para transmitir un acervo que circula, 
 
 ### 10.2 Paleta de colores
 
+La paleta se toma literalmente del wireframe de la Etapa 4 (`Wireframes.jpeg`), para que el producto y todos los entregables mantengan la misma identidad visual.
+
 | Color | Hex | Uso principal |
 |---|---|---|
-| Verde esmeralda | `#1F7A5C` | Color primario: logo, botones, cabeceras |
-| Azul tinta | `#14344F` | Textos y títulos |
-| Crema cálido | `#F7F3E8` | Fondo de pantallas y piezas |
-| Mostaza | `#E6A23C` | Acentos, alertas amigables y CTA secundario |
-| Gris pizarra | `#5B6B73` | Textos secundarios y bordes |
-| Rojo ladrillo | `#B4472E` | Estado «vencido» (solo en señales de alerta) |
+| Azul marino | `#1A3456` | Color dominante: cabeceras, textos y títulos |
+| Azul | `#205088` | Botones, enlaces y acentos |
+| Celeste | `#C3D5E1` | Bordes, rellenos suaves y fondos secundarios |
+| Blanco azulado | `#F8FCFF` | Fondo de pantallas y piezas |
+| Gris pizarra | `#708797` | Textos secundarios y bordes |
+| Arena | `#E8C090` | Acentos cálidos e hitos del cronograma |
+| Verde teal | `#185848` | Estados correctos y acciones activas |
 
-Contraste verificado: `#1F7A5C` sobre `#F7F3E8` y `#14344F` sobre `#F7F3E8` superan el mínimo AA para textos normales. El significado de los estados nunca depende solo del color: siempre se acompaña con texto («Disponible», «Por vencer», «Vencido»).
+Contraste verificado sobre `#F8FCFF`: azul marino 12,2:1, azul 7,9:1 y verde teal 8,1:1 (todos superan el mínimo AA). El gris pizarra (3,6:1) se reserva para textos secundarios grandes o bordes, no para texto pequeño. El significado de los estados nunca depende solo del color: siempre se acompaña con texto («Disponible», «Por vencer», «Vencido»).
 
 ### 10.3 Tipografías
 

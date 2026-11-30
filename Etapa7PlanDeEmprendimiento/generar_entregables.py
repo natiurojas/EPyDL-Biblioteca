@@ -17,15 +17,18 @@ from docx.oxml.ns import qn
 
 BASE = Path(__file__).resolve().parent
 
-GREEN = "1F7A5C"
-BLUE = "14344F"
-CREAM = "F7F3E8"
-MUSTARD = "E6A23C"
-GRAY = "5B6B73"
-WHITE = "FFFFFF"
+# Paleta tomada del Wireframes.jpeg (Etapa 4)
+NAVY = "1A3456"          # azul marino: color dominante / textos
+AZUL = "205088"          # azul: cabeceras y acentos
+CELESTE = "C3D5E1"       # celeste: bordes y rellenos suaves
+BLANCO_AZULADO = "F8FCFF"  # fondo
+GRIS = "708797"          # gris pizarra: textos secundarios
+ARENA = "E8C090"         # arena: acentos e hitos
+TEAL = "185848"          # verde teal: estados activos / OK
+WHITE = "FFFFFF"         # texto sobre fondos oscuros
 MONEY = '$ #.##0'
 
-thin = Side(style="thin", color="D8D2C4")
+thin = Side(style="thin", color=CELESTE)
 BORDER = Border(left=thin, right=thin, top=thin, bottom=thin)
 
 
@@ -34,12 +37,12 @@ def title(ws, text, subtitle, ncols):
     ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=ncols)
     c = ws.cell(1, 1, text)
     c.font = Font(name="Poppins", size=15, bold=True, color=WHITE)
-    c.fill = PatternFill("solid", fgColor=GREEN)
+    c.fill = PatternFill("solid", fgColor=AZUL)
     c.alignment = Alignment(vertical="center", indent=1)
     ws.row_dimensions[1].height = 30
     ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=ncols)
     c = ws.cell(2, 1, subtitle)
-    c.font = Font(name="Inter", size=10, italic=True, color=GRAY)
+    c.font = Font(name="Inter", size=10, italic=True, color=GRIS)
     c.alignment = Alignment(vertical="center", indent=1)
     ws.row_dimensions[2].height = 22
 
@@ -48,7 +51,7 @@ def header(ws, row, headers, start=1):
     for j, h in enumerate(headers, start):
         c = ws.cell(row, j, h)
         c.font = Font(name="Poppins", size=10, bold=True, color=WHITE)
-        c.fill = PatternFill("solid", fgColor=BLUE)
+        c.fill = PatternFill("solid", fgColor=NAVY)
         c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
         c.border = BORDER
     ws.row_dimensions[row].height = 34
@@ -57,7 +60,7 @@ def header(ws, row, headers, start=1):
 def row_values(ws, row, values, start=1, wrap=(), money_cols=(), center_cols=()):
     for j, v in enumerate(values, start):
         c = ws.cell(row, j, v)
-        c.font = Font(name="Inter", size=10, color=BLUE)
+        c.font = Font(name="Inter", size=10, color=NAVY)
         c.border = BORDER
         c.alignment = Alignment(
             vertical="center",
@@ -78,22 +81,22 @@ def total_row(ws, row, label, formula, ncols, money_col):
     ws.merge_cells(start_row=row, start_column=1, end_row=row, end_column=money_col - 1)
     c = ws.cell(row, 1, label)
     c.font = Font(name="Poppins", size=10, bold=True, color=WHITE)
-    c.fill = PatternFill("solid", fgColor=GREEN)
+    c.fill = PatternFill("solid", fgColor=AZUL)
     c.alignment = Alignment(vertical="center", indent=1, horizontal="right")
     c = ws.cell(row, money_col, formula)
     c.font = Font(name="Poppins", size=10, bold=True, color=WHITE)
-    c.fill = PatternFill("solid", fgColor=GREEN)
+    c.fill = PatternFill("solid", fgColor=AZUL)
     c.number_format = MONEY
     c.alignment = Alignment(vertical="center", horizontal="right")
     for j in range(money_col + 1, ncols + 1):
-        ws.cell(row, j).fill = PatternFill("solid", fgColor=GREEN)
+        ws.cell(row, j).fill = PatternFill("solid", fgColor=AZUL)
     ws.row_dimensions[row].height = 24
 
 
 def link(ws, cell_ref, url):
     c = ws[cell_ref]
     c.hyperlink = url
-    c.font = Font(name="Inter", size=10, color="0563C1", underline="single")
+    c.font = Font(name="Inter", size=10, color=AZUL, underline="single")
 
 
 # ---------------------------------------------------------------- constants
@@ -149,7 +152,7 @@ for item in INSUMOS:
                wrap=(2, 8, 9, 10), money_cols=(5, 6), center_cols=(3, 4))
     ws.cell(r, 6).number_format = MONEY
     ws.cell(r, 7).number_format = MONEY
-    ws.cell(r, 7).font = Font(name="Inter", size=10, bold=True, color=GREEN)
+    ws.cell(r, 7).font = Font(name="Inter", size=10, bold=True, color=AZUL)
     if url:
         link(ws, f"J{r}", url)
     r += 1
@@ -157,7 +160,7 @@ last = r - 1
 total_row(ws, r + 1, "TOTAL INVERSIÓN ÚNICA", f'=SUMIF($I$5:$I${last},"Inversión única",$G$5:$G${last})', 11, 7)
 total_row(ws, r + 2, "TOTAL COSTO MENSUAL", f'=SUMIF($I$5:$I${last},"Costo mensual",$G$5:$G${last})', 11, 7)
 ws.cell(r + 4, 1, "Nota: I-15 es una donación (costo directo $0). Costo evitado estimado: $350.000.")
-ws.cell(r + 4, 1).font = Font(name="Inter", size=9, italic=True, color=GRAY)
+ws.cell(r + 4, 1).font = Font(name="Inter", size=9, italic=True, color=GRIS)
 ws.freeze_panes = "A5"
 ws.auto_filter.ref = f"A4:K{last}"
 widths(ws, {"A": 8, "B": 20, "C": 38, "D": 8, "E": 11, "F": 18, "G": 18,
@@ -293,9 +296,9 @@ for col in range(2, 15):
 ws.cell(17, 15, "=O16").number_format = MONEY
 ws.cell(17, 15).font = Font(name="Poppins", size=10, bold=True, color=WHITE)
 for col in range(1, 16):
-    ws.cell(17, col).fill = PatternFill("solid", fgColor=GREEN)
+    ws.cell(17, col).fill = PatternFill("solid", fgColor=AZUL)
 for rr in range(5, 18):
-    ws.cell(rr, 14).font = Font(name="Inter", size=10, bold=True, color=GREEN)
+    ws.cell(rr, 14).font = Font(name="Inter", size=10, bold=True, color=AZUL)
 ws.freeze_panes = "B5"
 widths(ws, {"A": 8, "B": 11, "C": 14, "D": 15, "E": 14, "F": 18, "G": 18, "H": 12,
             "I": 16, "J": 12, "K": 18, "L": 14, "M": 16, "N": 18, "O": 19})
@@ -326,7 +329,7 @@ for name, formula, unit, interp in ind:
         ws.cell(r, 2).number_format = "0.0"
     else:
         ws.cell(r, 2).number_format = MONEY
-    ws.cell(r, 2).font = Font(name="Poppins", size=10, bold=True, color=GREEN)
+    ws.cell(r, 2).font = Font(name="Poppins", size=10, bold=True, color=AZUL)
     r += 1
 widths(ws, {"A": 42, "B": 20, "C": 14, "D": 66})
 
@@ -437,7 +440,7 @@ raci = [
     ("Compras y control de caja", "I", "A", "I", "I", "I", "R", "I"),
     ("Rendición de cuentas en asamblea", "A", "R", "C", "C", "I", "R", "C"),
 ]
-colors = {"R": "1F7A5C", "A": "14344F", "C": "E6A23C", "I": "D9E2E8", "R/A": "1F7A5C"}
+colors = {"R": TEAL, "A": NAVY, "C": ARENA, "I": CELESTE, "R/A": TEAL}
 for i, row in enumerate(raci, start=5):
     row_values(ws, i, list(row), wrap=(0,), center_cols=tuple(range(1, 8)))
     for j in range(2, 9):
@@ -445,7 +448,7 @@ for i, row in enumerate(raci, start=5):
         key = str(c.value)
         c.fill = PatternFill("solid", fgColor=colors.get(key, WHITE))
         c.font = Font(name="Poppins", size=10, bold=True,
-                      color=WHITE if key in ("R", "A", "R/A") else BLUE)
+                      color=WHITE if key in ("R", "A", "R/A") else NAVY)
 widths(ws, {"A": 40, "B": 13, "C": 13, "D": 16, "E": 14, "F": 14, "G": 13, "H": 16})
 ws.freeze_panes = "B5"
 wb.save(BASE / "04_Estructura_Responsables.xlsx")
@@ -487,8 +490,8 @@ for gid, task, owner, ini, fin, ent in gantt:
         ws.cell(r, col).alignment = Alignment(horizontal="center", vertical="center")
     r += 1
 last_g = r - 1
-green_fill = PatternFill("solid", fgColor="1F7A5C")
-mustard_fill = PatternFill("solid", fgColor="E6A23C")
+green_fill = PatternFill("solid", fgColor=TEAL)
+mustard_fill = PatternFill("solid", fgColor=ARENA)
 ws.conditional_formatting.add(
     f"F5:U{last_g}",
     FormulaRule(formula=['AND(F$4>=$D5,F$4<=$E5)'], fill=green_fill),
@@ -498,7 +501,7 @@ ws.conditional_formatting.add(
     FormulaRule(formula=['AND(F$4=$E5,$E5>0)'], fill=mustard_fill),
 )
 for rr in range(5, last_g + 1):
-    ws.cell(rr, 2).font = Font(name="Poppins", size=10, bold=True, color=BLUE)
+    ws.cell(rr, 2).font = Font(name="Poppins", size=10, bold=True, color=NAVY)
 widths(ws, {"A": 8, "B": 52, "C": 26, "D": 9, "E": 9, **{get_column_letter(i): 7 for i in range(6, 22)}, "V": 40})
 ws.freeze_panes = "F5"
 
@@ -575,7 +578,7 @@ def md_to_docx(md_path, out_path):
     normal = doc.styles["Normal"]
     normal.font.name = "Inter"
     normal.font.size = Pt(10.5)
-    for lvl, color in ((1, GREEN), (2, BLUE), (3, GREEN)):
+    for lvl, color in ((1, NAVY), (2, AZUL), (3, NAVY)):
         st = doc.styles[f"Heading {lvl}"]
         st.font.name = "Poppins"
         st.font.color.rgb = RGBColor.from_string(color)
@@ -618,7 +621,7 @@ def md_to_docx(md_path, out_path):
             add_runs(p, line[2:].strip())
             for run in p.runs:
                 run.italic = True
-                run.font.color.rgb = RGBColor.from_string(GRAY)
+                run.font.color.rgb = RGBColor.from_string(GRIS)
         elif line.startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|$", lines[i + 1].strip()):
             rows = []
             while i < len(lines) and lines[i].strip().startswith("|"):
@@ -638,7 +641,7 @@ def md_to_docx(md_path, out_path):
                     run.bold = True
                     run.font.color.rgb = RGBColor.from_string(WHITE)
                     run.font.size = Pt(9)
-                shade(hdr[j], BLUE)
+                shade(hdr[j], NAVY)
             for data in rows[1:]:
                 cells = table.add_row().cells
                 for j in range(ncols):

@@ -12,12 +12,12 @@
 |---|---|---|---|---|
 | 0:00–0:03 | Primer plano: mano buscando entre estanterías, hojas pasando rápido | «¿Dónde está ese libro…?» | «¿Cuántas veces buscaste un libro y no sabías si estaba?» | Cortes rápidos, sonido de páginas |
 | 0:03–0:06 | Corte seco a celular con la pantalla del catálogo | «Ahora se busca acá 📱» | «Lo buscás desde tu celular, en segundos.» | Zoom suave a la barra de búsqueda |
-| 0:06–0:10 | Pantalla: resultados y ficha con estado «Disponible» en verde | «Disponible ✅ · Ubicación: estante 3» | «Y sabés si está disponible antes de ir.» | Resaltar el badge verde con un círculo animado |
-| 0:10–0:14 | Mostrador: bibliotecario/a escanea el código y entrega el libro | «Préstamo en 40 segundos» | «El bibliotecario lo registra al instante.» | Transición wipe con color mostaza |
+| 0:06–0:10 | Pantalla: resultados y ficha con estado «Disponible» en verde teal | «Disponible ✅ · Ubicación: estante 3» | «Y sabés si está disponible antes de ir.» | Resaltar el badge teal con un círculo animado |
+| 0:10–0:14 | Mostrador: bibliotecario/a escanea el código y entrega el libro | «Préstamo en 40 segundos» | «El bibliotecario lo registra al instante.» | Transición wipe con color arena `#E8C090` |
 | 0:14–0:18 | Pantalla «Mis préstamos» con fecha y estado «Por vencer» | «Sabés cuándo devolverlo ⏰» | «Y recibís la fecha de devolución.» | Animación de calendario |
-| 0:18–0:22 | Panel del bibliotecario con contadores y libros vencidos en rojo ladrillo | «Menos libros perdidos» | «Todos sabemos qué libro tiene cada persona.» | Mostrar contador subiendo |
+| 0:18–0:22 | Panel del bibliotecario con contadores y libros vencidos con acento arena | «Menos libros perdidos» | «Todos sabemos qué libro tiene cada persona.» | Mostrar contador subiendo |
 | 0:22–0:26 | Manos depositando libros donados sobre la mesa | «¿Tenés un libro que ya leíste? Donalo 📚» | «Si tenés un libro que ya leíste, sumalo al catálogo.» | Luz cálida, plano detalle |
-| 0:26–0:30 | Logo LibroVivo + QR + texto final | **«LibroVivo · Tu biblioteca, siempre abierta. Seguinos y sumate 💚»** | «LibroVivo. Gratis, fácil, de nuestra escuela.» | Fundido a crema, logo en verde esmeralda, QR 2 s fijo |
+| 0:26–0:30 | Logo LibroVivo + QR + texto final | **«LibroVivo · Tu biblioteca, siempre abierta. Seguinos y sumate 💙»** | «LibroVivo. Gratis, fácil, de nuestra escuela.» | Fundido a blanco azulado, logo en azul marino, QR 2 s fijo |
 
 ---
 
@@ -36,16 +36,16 @@ Ficha del libro: título, autor, materia, badge «Disponible» y ubicación. El 
 Plano medio del bibliotecario/a con la notebook. Lector de código, sonido de «beep», entrega del libro a un/a estudiante. Se ve el logo en la esquina de la pantalla.
 
 **Plano 5 — Mis préstamos (0:14–0:18)**
-Scroll lento por la lista de préstamos activos. Se resalta la fecha de vencimiento con mostaza.
+Scroll lento por la lista de préstamos activos. Se resalta la fecha de vencimiento con arena `#E8C090`.
 
 **Plano 6 — Panel y vencidos (0:18–0:22)**
-Vista de escritorio con contadores. Se observa el estado «Vencido» en rojo ladrillo y su etiqueta de texto, para no depender solo del color.
+Vista de escritorio con contadores. Se observa el estado «Vencido» con acento arena y su etiqueta de texto, para no depender solo del color.
 
 **Plano 7 — Donación (0:22–0:26)**
 Mesa de madera, libros usados en movimiento, manos de distintas edades depositándolos. Luz natural de ventana.
 
 **Plano 8 — Cierre y CTA (0:26–0:30)**
-Fondo crema `#F7F3E8`, logo verde `#1F7A5C`, tipografía Poppins. QR que apunta al catálogo y a un formulario de socios. Texto fijo los últimos 2 segundos.
+Fondo blanco azulado `#F8FCFF`, logo azul marino `#1A3456`, tipografía Poppins. QR que apunta al catálogo y a un formulario de socios. Texto fijo los últimos 2 segundos.
 
 ---
 
@@ -54,7 +54,7 @@ Fondo crema `#F7F3E8`, logo verde `#1F7A5C`, tipografía Poppins. QR que apunta 
 - **Música:** pista instrumental alegre, 100–110 BPM, volumen bajo (-18 dB) debajo de la voz.
 - **Efectos:** pasos de páginas, «beep» del lector, suave «pop» al mostrar el badge disponible.
 - **Voz:** una persona joven, tono cercano, ritmo ágil, sin tecnicismos.
-- **Subtítulos:** Poppins semibold, blanco con sombra o crema sobre franja azul tinta, siempre en el tercio inferior.
+- **Subtítulos:** Poppins semibold, blanco azulado con sombra o blanco sobre franja azul marino, siempre en el tercio inferior.
 - **Accesibilidad:** alto contraste, sin flashes, texto alternativo en la descripción del post.
 
 ---
@@ -63,7 +63,7 @@ Fondo crema `#F7F3E8`, logo verde `#1F7A5C`, tipografía Poppins. QR que apunta 
 
 > 📚 ¿Sabés si el libro que buscás está disponible? Ahora podés verlo desde tu celular. LibroVivo es la biblioteca digital de nuestra escuela: gratis, hecha por la precooperativa y abierta para todos/as.
 >
-> 💚 Sumate como socio/a o doná un libro que ya leíste. Link en la bio.
+> 💙 Sumate como socio/a o doná un libro que ya leíste. Link en la bio.
 >
 > #LibroVivo #BibliotecaEscolar #LecturaCompartida #EconomíaSocial #CooperativaEscolar
 

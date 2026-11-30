@@ -25,3 +25,4 @@ Proyecto: **Digitalización y gestión de préstamos de la biblioteca escolar** 
 - Los precios son **de referencia al 30/11/2026**; los links de proveedores y servicios fueron verificados en esa fecha.
 - Las celdas con fórmulas se recalculan automáticamente al abrir los archivos en Excel.
 - Al ser una entidad sin fines de lucro, no se habla de "clientes" ni de "utilidades", sino de **beneficiarios/asociados** y de **excedente reinvertible**.
+- La identidad visual usa la **paleta extraída de `Wireframes.jpeg` (Etapa 4)**: navy `#1A3456`, azul `#205088`, celeste `#C3D5E1`, blanco azulado `#F8FCFF`, gris `#708797`, arena `#E8C090` y teal `#185848`. Está aplicada al Word, a los cuatro Excel, al Gantt y al brand board.
